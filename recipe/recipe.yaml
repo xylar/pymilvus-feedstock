@@ -30,7 +30,6 @@ requirements:
   run:
     - python >=${{ python_min }}
     # tightest of upstream's floors (python >=3.14) and exclusions (python <3.14)
-    # stricted constraint for python >=3.14
     - grpcio >=1.75.1,!=1.68.0,!=1.68.1,!=1.69.0,!=1.70.0,!=1.70.1,!=1.71.0,!=1.72.1,!=1.73.0
     - orjson >=3.10.15
     - protobuf >=5.27.2
